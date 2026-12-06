@@ -1,0 +1,16 @@
+{
+    "idf.currentSetup": "C:\\Workshop\\Esp\\.espressif\\v5.5.6\\esp-idf",
+    "idf.flashType": "UART",
+    "idf.openOcdConfigs": [
+        "board/esp32s3-builtin.cfg"
+    ],
+    "idf.customExtraVars": {
+        "IDF_TARGET": "esp32s3"
+    },
+    "clangd.path": "C:\\Espressif\\tools\\esp-clang\\esp-19.1.2_20250312\\esp-clang\\bin\\clangd.exe",
+    "clangd.arguments": [
+      "--background-index",
+      "--query-driver=**",
+      "--compile-commands-dir=c:\\Workshop\\Git\\Repositories\\vis4\\Final\\PortableFan_ExactWebUI_V9_MomentaryPower_ModeCycle\\build"
+    ]
+}
